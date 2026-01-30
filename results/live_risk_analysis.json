@@ -1,0 +1,62 @@
+{
+  "live_analysis": {
+    "protocol": {
+      "total_supply_usd": 12500000000,
+      "total_borrow_usd": 5800000000,
+      "utilization_rate": 0.464
+    },
+    "stress_tests": [
+      {
+        "scenario": "10% ETH price drop",
+        "price_drop": 0.1,
+        "pct_at_risk": 0.0,
+        "risk_level": "LOW"
+      },
+      {
+        "scenario": "20% ETH price drop",
+        "price_drop": 0.2,
+        "pct_at_risk": 65.83417315833272,
+        "risk_level": "CRITICAL"
+      },
+      {
+        "scenario": "30% ETH price drop",
+        "price_drop": 0.3,
+        "pct_at_risk": 65.83417315833272,
+        "risk_level": "CRITICAL"
+      },
+      {
+        "scenario": "40% ETH price drop",
+        "price_drop": 0.4,
+        "pct_at_risk": 88.26652111332926,
+        "risk_level": "CRITICAL"
+      },
+      {
+        "scenario": "50% ETH price drop (Black Swan)",
+        "price_drop": 0.5,
+        "pct_at_risk": 100.0,
+        "risk_level": "CRITICAL"
+      }
+    ],
+    "critical_threshold": 0.2
+  },
+  "historical_comparison": {
+    "current_utilization": 0.464,
+    "historical_comparison": {
+      "Aave Pre-May2022": {
+        "utilization": 0.55,
+        "outcome": "Minor stress during LUNA crash"
+      },
+      "Compound Nov2020": {
+        "utilization": 0.85,
+        "outcome": "DAI liquidation cascade"
+      },
+      "Aave Mar2023": {
+        "utilization": 0.48,
+        "outcome": "Stable through banking crisis"
+      }
+    },
+    "risk_assessment": "LOW - Conservative utilization"
+  },
+  "timestamp": "2026-01-30T16:09:20.975070",
+  "data_source": "MOCK"
+}

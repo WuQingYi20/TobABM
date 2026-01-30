@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-01-26T13:14:12.925690",
+  "framework_version": "0.1.0",
+  "simulations": {
+    "terra_death_spiral": {
+      "description": "Terra/UST algorithmic stablecoin collapse simulation",
+      "historical_loss": "$40B",
+      "abm_detection": false,
+      "key_finding": "Death spiral dynamics emerge from rational agent behavior under depeg stress",
+      "market_cap_loss": 138948790.92440796
+    },
+    "compound_cascade": {
+      "description": "Compound-style liquidation cascade simulation",
+      "historical_loss": "$89M",
+      "bad_debt_detected": "True",
+      "key_finding": "Gas auctions during rapid price drops create liquidation delays and bad debt",
+      "bad_debt_accumulated": 17335944.443318445
+    },
+    "governance_attack": {
+      "description": "Beanstalk-style flash loan governance attack",
+      "historical_loss": "$182M",
+      "attack_detected": false,
+      "protection_effective": true,
+      "key_finding": "Atomic propose+vote+execute enables flash loan governance attacks"
+    }
+  },
+  "conclusions": {
+    "abm_value": [
+      "Detects emergent systemic risks from agent interactions",
+      "Models attacker incentives and strategies",
+      "Reveals mechanism design flaws invisible to static analysis",
+      "Validates defense mechanisms against realistic attack scenarios"
+    ],
+    "static_analysis_gaps": [
+      "Cannot model multi-agent dynamics",
+      "Cannot detect economic incentive misalignments",
+      "Cannot simulate market stress conditions",
+      "Cannot evaluate governance game theory"
+    ]
+  }
+}
